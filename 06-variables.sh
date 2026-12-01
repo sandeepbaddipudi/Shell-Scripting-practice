@@ -4,8 +4,6 @@ START_TIME=$(date +%s)
 
 echo "Script Executed at:: $START_TIME"
 
-START_TIME=$(date +%s)
-
 sleep 10
 
 END_TIME=$(date +%s)
