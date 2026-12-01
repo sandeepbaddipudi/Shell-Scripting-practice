@@ -14,6 +14,11 @@
 # Backgroud process id: $!
 # Exit status of previous command: $?
 
+# $@ vs $*
+
+# $@ Treats as args in separate
+# $* treats like single args
+
 echo "All varibales passed to script: $@"
 
 echo "Number of variables passed to script: $#"
