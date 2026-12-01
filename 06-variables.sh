@@ -1,12 +1,15 @@
 #!/bin/bash
 
-START_TIME=$(date+%s)
+START_TIME=$(date +%s)
 
 echo "Script Executed at:: $START_TIME"
 
-# START_TIME=$(date)
+START_TIME=$(date +%s)
 
-# sleep 10
+sleep 10
 
-# END_DATE=$(date)
+END_TIME=$(date +%s)
 
+TOTAL_TIME=$(($END_TIME-$START_TIME))
+
+echo "Script Executed at:: $TOTAL_TIME"
