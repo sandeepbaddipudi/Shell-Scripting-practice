@@ -2,7 +2,7 @@
 
 START_TIME=$(date +%s)
 
-echo "Script Executed at:: $START_TIME"
+#echo "Script Executed at:: $START_TIME"
 
 sleep 10
 
