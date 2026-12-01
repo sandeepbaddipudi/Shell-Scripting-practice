@@ -5,10 +5,9 @@
 # -eq -equal
 # -ne not equal
 
-NUMBER=25
+NUMBER=1
 
 if [ $NUMBER -gt 20 ]; then
-
     echo "given number: $NUMBER is greater then 20"
 elif [ $NUMBER -eq 20 ]; then 
     echo "given number: $NUMBER is equal to 20"
